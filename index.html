@@ -81,6 +81,15 @@ h2{font-size:clamp(1.9rem,1.3rem + 1.9vw,2.75rem)}.h2-w{max-width:46rem}.h2-lt{c
 @media(max-width:1080px){.pa-tabs{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:860px){.pa-p{grid-template-columns:1fr;gap:1.6rem;padding:2.2rem 1.7rem}.pa-p h3{font-size:1.8rem}}
 @media(max-width:600px){.pa-tabs{grid-template-columns:1fr 1fr}.pa-t{min-height:5.6rem;padding:.9rem 1rem;border-radius:22px}.pa-t b{font-size:1rem}}
+/* our approach: rule, then three open columns */
+.h2-w{max-width:37rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;margin-top:3.2rem;padding-top:2.4rem;border-top:2px solid var(--navy)}
+.steps i{display:block;font:400 2.5rem/1 var(--serif);color:var(--accent);font-style:normal}
+.steps b{display:block;margin:1.1rem 0 .7rem;font-size:1.1rem;font-weight:600;color:var(--navy)}
+.steps p{margin:0;color:var(--soft);font-size:.96rem;line-height:1.65}
+@media(max-width:860px){.steps{grid-template-columns:1fr;gap:2.2rem}}
+.sec-head h2.h2-wide{max-width:none}
+@media(max-width:600px){.pa-t:last-child{grid-column:1/-1}}
 </style>
 </head>
 <body id="top">
@@ -131,7 +140,7 @@ h2{font-size:clamp(1.9rem,1.3rem + 1.9vw,2.75rem)}.h2-w{max-width:46rem}.h2-lt{c
 </div></section>
 
 <section class="sec" id="insights"><div class="wrap">
- <div class="sec-head"><div><p class="eyebrow">Insights</p><h2>Notes from our lending <em>practice.</em></h2></div><a class="tlink" href="https://www.kesslerlaw.com/blog/" target="_blank" rel="noopener">All insights <span aria-hidden="true">&#8599;</span></a></div>
+ <div class="sec-head"><div><p class="eyebrow">Insights</p><h2 class="h2-wide">Notes from our lending practice.</h2></div><a class="tlink" href="https://www.kesslerlaw.com/blog/" target="_blank" rel="noopener">All insights <span aria-hidden="true">&#8599;</span></a></div>
  <div class="inss"><a class="ins" href="https://www.kesslerlaw.com/blog/where-you-sign-matters-floridas-documentary-stamp-tax-on-out-of-state-loans/" target="_blank" rel="noopener"><span class="ins-h"><i>Florida</i><b>Documentary stamp tax</b></span><span class="ins-b"><strong>Where You Sign Matters: Florida’s Documentary Stamp Tax on Out-of-State Loans</strong><span>Signing or accepting a note in Florida can trigger the tax, even on an out-of-state deal.</span><em>Read the insight</em></span></a><a class="ins" href="https://www.kesslerlaw.com/blog/deed-in-lieu-of-foreclosure-what-commercial-lenders-and-borrowers-need-to-know-in-new-jersey/" target="_blank" rel="noopener"><span class="ins-h"><i>New Jersey</i><b>Deed in lieu</b></span><span class="ins-b"><strong>Deed in Lieu of Foreclosure: What Commercial Lenders and Borrowers Need to Know in New Jersey</strong><span>The tradeoffs to weigh and the checks to run before accepting a deed in lieu.</span><em>Read the insight</em></span></a><a class="ins" href="https://www.kesslerlaw.com/blog/what-new-jersey-private-hard-money-lenders-need-to-know-about-usury/" target="_blank" rel="noopener"><span class="ins-h"><i>New Jersey</i><b>Usury</b></span><span class="ins-b"><strong>What New Jersey Private/Hard Money Lenders Need to Know About Usury</strong><span>When a private lender’s loan falls outside New Jersey’s civil usury limits.</span><em>Read the insight</em></span></a></div>
 </div></section>
 
