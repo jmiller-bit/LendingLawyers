@@ -24,7 +24,7 @@ h2{font-size:clamp(1.9rem,1.3rem + 1.9vw,2.75rem)}.h2-w{max-width:46rem}.h2-lt{c
 .pill--lg{padding:.95rem 1.8rem;font-size:1rem}.pill--full{width:100%}
 .topbar{background:var(--ink);color:#c9d6e3;font-size:.78rem}.topbar-in{display:flex;justify-content:space-between;gap:1rem;height:2.6rem;align-items:center}
 .topbar p{margin:0;display:flex;gap:1.4rem;align-items:center}.tb-s span{text-transform:uppercase;letter-spacing:.16em}.tb-s span+span::before{content:"|";margin-right:1.4rem;opacity:.5}.tb-t a{text-decoration:none}.tb-t a:hover{color:#fff}
-.hdr{position:absolute;left:0;right:0;z-index:20}.hdr-in{display:flex;align-items:center;justify-content:space-between;height:5.5rem}
+.hdr{position:fixed;top:var(--tb,2.6rem);left:0;right:0;z-index:50;transition:background .25s,box-shadow .25s}.hdr.is-stuck{background:rgba(8,22,38,.96);box-shadow:0 6px 24px rgba(0,0,0,.22)}.hdr.is-stuck .hdr-in{height:4.4rem}.hdr-in{transition:height .25s}html{scroll-padding-top:5rem}.hdr-in{display:flex;align-items:center;justify-content:space-between;height:5.5rem}
 .logo{text-decoration:none;display:block;line-height:1}.logo-m{font:600 1.75rem/1 var(--serif);color:#fff;letter-spacing:-.01em}.logo-m b{color:var(--sky);font-weight:600}
 .logo-s{display:block;margin-top:.5rem;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:#d2dde8}
 .nav{display:flex;align-items:center;gap:1.9rem}.nav a:not(.pill){color:#fff;text-decoration:none;font-weight:500;font-size:.96rem}.nav a:not(.pill):hover{color:var(--sky)}
@@ -47,7 +47,7 @@ h2{font-size:clamp(1.9rem,1.3rem + 1.9vw,2.75rem)}.h2-w{max-width:46rem}.h2-lt{c
 .firm{display:grid;grid-template-columns:1fr 1.1fr;gap:4.5rem;align-items:center}.firm-img{width:100%;height:auto;border-radius:var(--r)}.firm-p{margin:1.3rem 0 0;color:var(--soft)}
 .checks{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:1rem}.checks li{position:relative;padding-left:2.1rem}.checks li::before{content:"";position:absolute;left:0;top:.35rem;width:1.15rem;height:1.15rem;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.6 2.6L12 5.6' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}.checks b{color:var(--navy)}
 .attys{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}.atty{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;transition:transform .2s,box-shadow .2s}.atty:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(8,22,38,.12)}
-.atty-ph{aspect-ratio:4/4.4;background:#e4eaf0;overflow:hidden}.atty-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}.atty-t{display:flex;flex-direction:column;gap:.25rem;padding:1.4rem 1.6rem .4rem}.atty-t b{font:600 1.3rem var(--serif);color:var(--navy)}.atty-t i{font-style:normal;color:var(--accent);font-weight:600;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}.atty-t em{font-style:normal;font-weight:400;color:var(--soft);font-size:.92rem;margin-top:.3rem}.atty-go{padding:.6rem 1.6rem 1.5rem;font-weight:600;font-size:.92rem;color:var(--accent)}
+.atty-ph{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:1.09;background:linear-gradient(135deg,#17466f,#0b1f33 72%);overflow:hidden}.atty-fr{position:absolute;inset:12px;border:1px solid rgba(247,247,244,.24);border-radius:12px;pointer-events:none}.atty-ph img{position:relative;width:auto;height:80%;aspect-ratio:5/7;object-fit:cover;object-position:50% 14%;border:5px solid #efefec;border-radius:4px;box-shadow:0 10px 24px rgba(0,0,0,.28)}.atty-t{display:flex;flex-direction:column;gap:.25rem;padding:1.4rem 1.6rem .4rem}.atty-t b{font:600 1.3rem var(--serif);color:var(--navy)}.atty-t i{font-style:normal;color:var(--accent);font-weight:600;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}.atty-t em{font-style:normal;font-weight:400;color:var(--soft);font-size:.92rem;margin-top:.3rem}.atty-go{padding:.6rem 1.6rem 1.5rem;font-weight:600;font-size:.92rem;color:var(--accent)}
 .inss{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}.ins{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;transition:transform .2s,box-shadow .2s}.ins:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(8,22,38,.12)}
 .ins-h{display:flex;flex-direction:column;gap:.35rem;padding:1.3rem 1.6rem;background:var(--navy)}.ins-h i{font-style:normal;font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sky)}.ins-h b{font:600 1.45rem/1.15 var(--serif);color:#fff}
 .ins-b{display:flex;flex-direction:column;gap:.7rem;padding:1.5rem 1.6rem 1.7rem;flex:1}.ins-b strong{font-size:1.05rem;line-height:1.35;color:var(--navy)}.ins-b>span{color:var(--soft);font-size:.95rem}.ins-b em{margin-top:auto;padding-top:.5rem;font-size:.92rem;color:var(--accent)}
@@ -65,6 +65,8 @@ h2{font-size:clamp(1.9rem,1.3rem + 1.9vw,2.75rem)}.h2-w{max-width:46rem}.h2-lt{c
 @media(max-width:1080px){.nav a:not(.pill):not(:last-of-type){display:none}.nav{gap:1rem}.nav a[href*="kesslerlaw"]{display:none}.areas,.attys,.inss,.offs{grid-template-columns:repeat(2,1fr)}.ftr-g{grid-template-columns:1fr 1fr}.firm{gap:2.5rem}.cta-in{gap:3rem}}
 @media(max-width:860px){.nav{display:none}.mnav{display:block}.topbar .tb-t a:not(:first-child){display:none}.hero{padding:9.5rem 0 9rem}.quick-grid,.steps,.bubs{grid-template-columns:1fr}.firm,.cta-in{grid-template-columns:1fr}.sec-head{flex-direction:column;align-items:flex-start;gap:1.2rem}.sec{padding:4.5rem 0}.f2{grid-template-columns:1fr}.off-d{min-height:0}}
 @media(max-width:600px){.areas,.attys,.inss,.offs{grid-template-columns:1fr}.ftr-g{grid-template-columns:1fr}.topbar .tb-s{display:none}.topbar-in{justify-content:center}.hero-btns .pill{width:100%}.wrap{width:min(100% - 2rem,77.5rem)}}
+
+.bub{overflow:hidden}
 </style>
 </head>
 <body id="top">
@@ -111,7 +113,7 @@ h2{font-size:clamp(1.9rem,1.3rem + 1.9vw,2.75rem)}.h2-w{max-width:46rem}.h2-lt{c
 
 <section class="sec sec--pale" id="attorneys"><div class="wrap">
  <div class="sec-head"><div><p class="eyebrow">Attorneys</p><h2>Real estate counsel for <em>every market cycle.</em></h2></div><a class="tlink" href="https://www.kesslerlaw.com/attorneys/" target="_blank" rel="noopener">All attorneys <span aria-hidden="true">&#8599;</span></a></div>
- <div class="attys"><a class="atty" href="https://www.kesslerlaw.com/attorneys/david-kessler/" target="_blank" rel="noopener"><span class="atty-ph"><img src="assets/david.jpg" alt="Portrait of David Kessler, Member at Kessler Law, LLC" width="200" height="280" loading="lazy"></span><span class="atty-t"><b>David Kessler</b><i>Member</i><em>Commercial real estate, acquisitions and sales, leasing, finance</em></span><span class="atty-go">View profile <span aria-hidden="true">&rarr;</span></span></a><a class="atty" href="https://www.kesslerlaw.com/attorneys/adam-s-kessler/" target="_blank" rel="noopener"><span class="atty-ph"><img src="assets/adam.jpg" alt="Portrait of Adam S. Kessler, Member at Kessler Law, LLC" width="200" height="280" loading="lazy"></span><span class="atty-t"><b>Adam S. Kessler</b><i>Member</i><em>Real estate transactions, commercial litigation</em></span><span class="atty-go">View profile <span aria-hidden="true">&rarr;</span></span></a><a class="atty" href="https://www.kesslerlaw.com/attorneys/michelle-conroy/" target="_blank" rel="noopener"><span class="atty-ph"><img src="assets/michelle.jpg" alt="Portrait of Michelle Conroy, Member at Kessler Law, LLC" width="200" height="280" loading="lazy"></span><span class="atty-t"><b>Michelle Conroy</b><i>Member</i><em>Real estate transactions, litigation, landlord-tenant, collections</em></span><span class="atty-go">View profile <span aria-hidden="true">&rarr;</span></span></a></div>
+ <div class="attys"><a class="atty" href="https://www.kesslerlaw.com/attorneys/david-kessler/" target="_blank" rel="noopener"><span class="atty-ph"><i class="atty-fr" aria-hidden="true"></i><img src="assets/david.jpg" alt="Portrait of David Kessler, Member at Kessler Law, LLC" width="200" height="280" loading="lazy"></span><span class="atty-t"><b>David Kessler</b><i>Member</i></span><span class="atty-go">View profile <span aria-hidden="true">&rarr;</span></span></a><a class="atty" href="https://www.kesslerlaw.com/attorneys/adam-s-kessler/" target="_blank" rel="noopener"><span class="atty-ph"><i class="atty-fr" aria-hidden="true"></i><img src="assets/adam.jpg" alt="Portrait of Adam S. Kessler, Member at Kessler Law, LLC" width="200" height="280" loading="lazy"></span><span class="atty-t"><b>Adam S. Kessler</b><i>Member</i></span><span class="atty-go">View profile <span aria-hidden="true">&rarr;</span></span></a><a class="atty" href="https://www.kesslerlaw.com/attorneys/michelle-conroy/" target="_blank" rel="noopener"><span class="atty-ph"><i class="atty-fr" aria-hidden="true"></i><img src="assets/michelle.jpg" alt="Portrait of Michelle Conroy, Member at Kessler Law, LLC" width="200" height="280" loading="lazy"></span><span class="atty-t"><b>Michelle Conroy</b><i>Member</i></span><span class="atty-go">View profile <span aria-hidden="true">&rarr;</span></span></a></div>
 </div></section>
 
 <section class="sec" id="insights"><div class="wrap">
@@ -152,5 +154,23 @@ h2{font-size:clamp(1.9rem,1.3rem + 1.9vw,2.75rem)}.h2-w{max-width:46rem}.h2-lt{c
  </div>
  <p class="ftr-l">&copy; 2026 Kessler Law, LLC. Attorney Advertising. Prior results do not guarantee a similar outcome. The content of this site is general information and not legal advice.</p>
 </div></footer>
+<script>
+(function(){
+var h=document.querySelector('.hdr'),t=document.querySelector('.topbar');
+function s(){var y=window.scrollY||0,th=t?t.offsetHeight:0;document.documentElement.style.setProperty('--tb',Math.max(0,th-y)+'px');h.classList.toggle('is-stuck',y>th+4)}
+s();window.addEventListener('scroll',s,{passive:true});window.addEventListener('resize',s);
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.bub').forEach(function(d){
+ var sm=d.querySelector('summary'),a=null;
+ sm.addEventListener('click',function(e){
+  e.preventDefault();if(rm){d.open=!d.open;return}
+  if(a)a.cancel();
+  var from=d.offsetHeight,to;
+  if(d.open){to=sm.offsetHeight;a=d.animate({height:[from+'px',to+'px']},{duration:320,easing:'cubic-bezier(.4,0,.2,1)'});a.onfinish=function(){d.open=false;a=null}}
+  else{d.open=true;to=d.scrollHeight;a=d.animate({height:[from+'px',to+'px']},{duration:340,easing:'cubic-bezier(.4,0,.2,1)'});a.onfinish=function(){a=null}}
+ });
+});
+})();
+</script>
 </body>
 </html>
